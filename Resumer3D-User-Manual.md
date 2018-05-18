@@ -9,6 +9,7 @@ Before using the Resumer 3D, you need to configure your printer's USB communicat
 https://github.com/Resumer3d/info/blob/master/boxTool.zip?raw=true 
 
 **2.2.1** Ensure Resumer 3D is connected to your PC, Open BoxTool.exe from the extracted folder  and click “Refresh” to auto select the com port In this example it is “COM7”
+
 ![](https://github.com/Resumer3d/info/raw/master/image/1.jpg)
 
 **2.2.2**  Now click “Open Port” Please note that “Open Port” has changed to “Close Port” this means the com port is now active
