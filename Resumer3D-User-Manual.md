@@ -1,7 +1,7 @@
 ## 1.	Instruction
-* 1.1	Resumer 3D is compatible with most FDM Prusa style 3D printers on the market, if you find that it does not work well, please get in touch with resumer3d@gmail.com, we will contact you within 24 hours. 
-* 1.2	Resumer 3D only works with printing from SD/TF card, currently it`s not compatible with printing from PC. 
-* 1.3	Pease put the G-code file on to the SD/TF card base directory, Resumer 3D cannot resume G-code which is in a folder. 
+* Resumer 3D is compatible with most FDM Prusa style 3D printers on the market, if you find that it does not work well, please get in touch with resumer3d@gmail.com, we will contact you within 24 hours. 
+* Resumer 3D only works with printing from SD/TF card, currently it`s not compatible with printing from PC. 
+* Pease put the G-code file on to the SD/TF card base directory, Resumer 3D cannot resume G-code which is in a folder. 
 ## 2.	Setting 
 Before using the Resumer 3D, you need to configure your printer's USB communication baud rate into the module. 
 * 2.1	Connect Resumer 3D to your PC via micro USB cable, setup CP2102 driver, download it from https://github.com/Resumer3d/info
@@ -43,13 +43,13 @@ If you want to resume a failed print because of a nozzle jam or tangled filament
 ### 4.2.1	Adjust Z-axis height of Nozzle
    Note: When you reboot the 3D printer, the red light will always be on if there is data to be resumed, while the red light is on, you can adjust the height of the nozzle by using “+”and”-”buttons on Resumer 3D or by the height option on some 3D printers, once you have your desired height press![](https://github.com/Resumer3d/info/raw/master/image/6.jpg)to resume the printing from the proper height. Below are two methods to adjust the height of the nozzle. 
 
-### Method 1: “+” and“-” Buttons
+* Method 1: “+” and“-” Buttons
 When the lights of the “+”and”-” keys are on that means the height of the nozzle is adjustable. 
 “+” Button: This will increase Z-axis value of nozzle, by 0.2mm each time you press the button
 “-” Button: This will decrease Z-axis value of nozzle, by 0.2mm each time you press the button
 When you are sure the Z-axis value of nozzle is as you desire it, press ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) key, Resumer 3D will resume the printing from the height you set.  
 
-### Method 2: adjust Z-axis height from 3D printer
+* Method 2: adjust Z-axis height from 3D printer
 You might also be able to adjust Z-axis height by the height knob on your 3D printer. Note: If your firmware is marilin 1.1.0 or above, you have to home X Y Z before you adjust Z-axis value of the nozzle.
 
 ### 4.3	Clear history 
