@@ -1,4 +1,3 @@
-# Resumer3D User Manual
 ## 1.	Instruction
 * 1.1	Resumer 3D is compatible with most FDM Prusa style 3D printers on the market, if you find that it does not work well, please get in touch with resumer3d@gmail.com, we will contact you within 24 hours. 
 * 1.2	Resumer 3D only works with printing from SD/TF card, currently it`s not compatible with printing from PC. 
