@@ -13,6 +13,7 @@ https://github.com/Resumer3d/info/blob/master/boxTool.zip?raw=true
 ![](https://github.com/Resumer3d/info/raw/master/image/1.jpg)
 
 **2.2.2**  Now click “Open Port” Please note that “Open Port” has changed to “Close Port” this means the com port is now active
+
 ![](https://github.com/Resumer3d/info/raw/master/image/2.jpg)  ![](https://github.com/Resumer3d/info/raw/master/image/3.jpg)
 
 **2.2.3** Now you need to select or input the Baud rate for your 3D Printer in this example we will use “115200” once you have selected the Baud rate for your printer click “Set Printer BaudRate”
