@@ -49,20 +49,22 @@ If you want to resume a failed print because of a nozzle jam or tangled filament
 
    Note: When you reboot the 3D printer, the red light will always be on if there is data to be resumed, while the red light is on, you can adjust the height of the nozzle by using “+”and”-”buttons on Resumer 3D or by the height option on some 3D printers, once you have your desired height press![](https://github.com/Resumer3d/info/raw/master/image/6.jpg)to resume the printing from the proper height. Below are two methods to adjust the height of the nozzle. 
 
- **Method 1:** “+” and“-” Buttons
+    **Method 1:** “+” and“-” Buttons
 When the lights of the “+”and”-” keys are on that means the height of the nozzle is adjustable. 
 “+” Button: This will increase Z-axis value of nozzle, by 0.2mm each time you press the button
 “-” Button: This will decrease Z-axis value of nozzle, by 0.2mm each time you press the button
 When you are sure the Z-axis value of nozzle is as you desire it, press ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) key, Resumer 3D will resume the printing from the height you set.  
 
- **Method 2:** adjust Z-axis height from 3D printer
-You might also be able to adjust Z-axis height by the height knob on your 3D printer. Note: If your firmware is marilin 1.1.0 or above, you have to home X Y Z before you adjust Z-axis value of the nozzle.
+    **Method 2:** adjust Z-axis height from 3D printer
+You might also be able to adjust Z-axis height by the height knob on your 3D printer. 
+
 
 * 4.3	Clear history 
 If you do not want to resume the interrupted print when you reboot your 3D printer, you can clear the history by pressing “-”and “+”buttons at the same time, while holding “+” and “-“press ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) button, the light of ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) button will turn green from red, this means the history is cleared successfully. 
 
 ## 5.	Instruction of toggle switch 
-* 5.1	Home Z-axis before resuming  ![](https://github.com/Resumer3d/info/raw/master/image/7.jpg)
-If your 3D printer firmware is marlin 1.1.0 or above, please set the toggle switch to![](https://github.com/Resumer3d/info/raw/master/image/7.jpg)  , otherwise Resumer 3D will misalign when it resumes. Because marlin firmware team has revised G92 G-code, home Z-axis is mandatory. Otherwise you need to see it to ![](https://github.com/Resumer3d/info/raw/master/image/8.jpg) 
+   
+   ![](https://github.com/Resumer3d/info/raw/master/image/7.jpg) Home Z-axis before resuming;
 
-* 5.2 Not Home Z-axis before resuming  ![](https://github.com/Resumer3d/info/raw/master/image/8.jpg)
+   ![](https://github.com/Resumer3d/info/raw/master/image/8.jpg) Not Home Z-axis before resuming.
+
