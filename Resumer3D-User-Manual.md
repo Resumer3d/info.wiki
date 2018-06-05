@@ -24,6 +24,9 @@ When the Baud Rate is set you will get a message like this
 ![](https://github.com/Resumer3d/info/raw/master/image/5.jpg) 
 
 You are now ready to connect the Resumer 3D to your printer
+
+**If you don’t want to use BoxTool.exe or have Mac only,** here is another way: you can use the PC print software (e.g. Repetier-Host)connect to Resumer3D like the way connect to a printer and send a gcode command "M5000 115200" to Resumer3D, and then Resumer3d will save it and connect to printer with baudrate of 115200.  (the baudrate is based on your printer, the common baudrate are 115200,250000,256000)
+
 ## 3.	Printing
 * 3.1	Disconnect Resumer 3D from your PC, connect Resumer 3D to your 3D printer Via USB Port cable.
 * 3.2	Turn on your 3D printer; keep Resumer 3D connected to the 3D printer while it is printing. If there is no light on, the external power supply is needed with the micro USB cable.
