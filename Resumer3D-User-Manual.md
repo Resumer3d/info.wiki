@@ -45,7 +45,7 @@ If the printer is interrupted by a power outage, or you interrupt the printing i
 * 4.2	Resume printings from any printed layer 
 If you want to resume a failed print because of a nozzle jam or tangled filament, you may need to adjust the Z-axis height of the Nozzle, Resumer 3D will resume printings from user allocated height. 
    
-   Adjust Z-axis height of Nozzle.
+   **Adjust Z-axis height of Nozzle.**
 
    Note: When you reboot the 3D printer, the red light will always be on if there is data to be resumed, while the red light is on, you can adjust the height of the nozzle by using “+”and”-”buttons on Resumer 3D or by the height option on some 3D printers, once you have your desired height press![](https://github.com/Resumer3d/info/raw/master/image/6.jpg)to resume the printing from the proper height. Below are two methods to adjust the height of the nozzle. 
 
@@ -58,8 +58,12 @@ When you are sure the Z-axis value of nozzle is as you desire it, press ![](http
     **Method 2:** adjust Z-axis height from 3D printer
 You might also be able to adjust Z-axis height by the height knob on your 3D printer. 
 
+**Note:** If your firmware is Marlin 1.1.0 or above, you have to home X Y Z first, then adjust Z-axis from 3D printer, and don’t use +/-buttons. Because of the function of G92 command is changed.
+Otherwise you can enable “NO_WORKSPACE_OFFSETS” in the Marlin to get G92 to behave like it did in Marlin 1.0
 
-* 4.3	Clear history 
+
+* 4.3 Clear history
+
 If you do not want to resume the interrupted print when you reboot your 3D printer, you can clear the history by pressing “-”and “+”buttons at the same time, while holding “+” and “-“press ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) button, the light of ![](https://github.com/Resumer3d/info/raw/master/image/6.jpg) button will turn green from red, this means the history is cleared successfully. 
 
 ## 5.	Instruction of toggle switch 
