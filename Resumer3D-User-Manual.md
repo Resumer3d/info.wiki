@@ -1,5 +1,5 @@
 ## 1.	Instruction
-* Resumer 3D is compatible with most FDM Prusa style 3D printers on the market, if you find that it does not work well, please get in touch with resumer3d@gmail.com, we will contact you within 24 hours. 
+* Resumer 3D is compatible with most FDM Prusa style 3D printers on the market, if you find that it does not work well, please get in touch with hackaday123@163.com, we will contact you within 24 hours. 
 * Resumer 3D only works with printing from SD/TF card, currently it`s not compatible with printing from PC. 
 * Pease put the G-code file on to the SD/TF card base directory, Resumer 3D cannot resume G-code which is in a folder. 
 ## 2.	Setting 
